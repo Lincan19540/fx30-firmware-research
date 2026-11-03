@@ -1,0 +1,25 @@
+# —— 公开仓库不收录的大文件 ——
+# QEMU 完整归档：由使用者自行下载，不入 Git（见 README / SOURCES.md）
+code/source/vendor/*.tar.*
+code/source/vendor/*.tar.xz
+
+# 预编译产物：超出 GitHub 单文件 100 MB 限制，走 Releases 或自行编译
+prebuilt/sources/qemu-11.1.2/build-sony-ui/qemu-system-aarch64
+prebuilt/sources/qemu-11.1.2/build-user/qemu-aarch64
+prebuilt/sources/**/build-*/**/*.o
+prebuilt/sources/**/build-*/**/*.d
+
+# —— 使用者本地输入（Sony 原厂材料与派生资产）——
+code/incoming/
+code/overwrite/
+code/runtime/bodydata-cache/
+code/runtime/tmp/
+code/runtime/sources/
+code/runtime/analysis/menu-root/
+code/runtime/analysis/unpacked/
+
+# —— 系统垃圾 ——
+.DS_Store
+**/.DS_Store
+__pycache__/
+*.pyc

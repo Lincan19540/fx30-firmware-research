@@ -1,0 +1,10 @@
+=== experiment diff 2026-10-27T18:48:59+08:00 ===
+--- before ---
+28:    return 250LL << (s->control & 7); /* 4 MHz input clock */
+--- after ---
+28:    return 8000LL << (s->control & 7); /* experiment: 8000 ns */
+191:def wait_initial_model_commit(proc, console, timeout=30):
+224:def serial_command(proc, console, command, timeout=90, monitor=None,allow_faulted_cleanup=False):
+--- after ---
+191:def wait_initial_model_commit(proc, console, timeout=300):
+224:def serial_command(proc, console, command, timeout=300, monitor=None,allow_faulted_cleanup=False):
